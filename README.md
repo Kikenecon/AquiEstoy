@@ -16,7 +16,7 @@ Addon para **World of Warcraft 3.3.5a (Wrath of the Lich King)**, pensado para s
 
 | En un campo de batalla | Ventana de configuración |
 |---|---|
-| ![Mapa en BG](mapa-bg.jpg) | ![configuracion.jpg) |
+| ![Mapa en BG](mapa-bg.jpg) | ![configuracion](configuracion.jpg) |
 
 ## ✨ Características
 
