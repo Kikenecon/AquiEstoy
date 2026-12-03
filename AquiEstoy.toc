@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: |cffff3333Aqui|rEstoy
+## Notes: Marca tu posicion en el mapa con una onda pulsante muy visible. Ideal para BGs. Config: /ae
+## Author: Kikenecon
+## Version: 1.2.0
+## X-Website: https://github.com/Kikenecon/AquiEstoy
+## X-Category: Map
+## SavedVariables: AquiEstoyDB
+
+AquiEstoy.lua
